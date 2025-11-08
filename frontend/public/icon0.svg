@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000"><g clip-path="url(#SvgjsClipPath1128)"><rect width="1000" height="1000" fill="#ffffff"></rect><g transform="matrix(0.4308620318222386,0,0,0.4308620318222386,225.57966331209803,150)"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="1273.82" height="1624.65"><svg id="uuid-c81af4cc-f7d9-4ec0-a62d-6973aef3adb7" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1273.82 1624.65">
+  <defs>
+    <linearGradient id="uuid-c5988dad-0a11-4300-a5e1-d3514c31155c" x1="41.25" y1="505.29" x2="1273.82" y2="505.29" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2b7fff"></stop>
+      <stop offset="1" stop-color="#a855f7"></stop>
+    </linearGradient>
+    <linearGradient id="uuid-e73eada1-9f54-4a84-b2cc-f20cfd12db87" x1="0" y1="1118.99" x2="1234.04" y2="1118.99" xlink:href="#uuid-c5988dad-0a11-4300-a5e1-d3514c31155c"></linearGradient>
+  <clipPath id="SvgjsClipPath1128"><rect width="1000" height="1000" x="0" y="0" rx="300" ry="300"></rect></clipPath></defs>
+  <path d="M1273.82,387.14c-65.9-.14-164.12-24.55-226.97-5.14-46.22,14.28-119.63,128.56-155.22,165.77l3.22-182.65c-5.59-16.26-62.09-35.56-81.39-41.28C282.45,166.47-45.95,613.07,468.9,933.26l144.37,77.31C340.23,943.25-25.69,779,51.8,434.37,139.66,43.62,681.96,42.52,986.41,138.32L1108.74,0l-.56,227.17,165.64,159.97Z" style="fill: url(#uuid-c5988dad-0a11-4300-a5e1-d3514c31155c);"></path>
+  <path d="M1157.01,1337.79c-173.7,242.53-606.89,236.98-858.49,137.63l-138.01,149.23c.13-65.96,24.53-164.31,5.14-227.21-16.18-52.47-134.72-110.16-165.64-159.97,64.04,2.43,166.4,23.85,226.97,5.14,45.39-14.02,118.67-129.49,155.22-165.77,23.88,53.77-20.6,131.57-3.24,182.68,10.17,29.94,151.02,57.18,183.58,61.77,169.16,23.82,419.07-3.93,486.79-190.6,82.49-227.36-200.62-449.62-393.39-507.37-15.48-12.74,10.47-10.22,17.92-8.71,167.38,33.92,452.63,171.2,526.2,332.95,58.94,129.56,39.1,275.54-43.05,390.25Z" style="fill: url(#uuid-e73eada1-9f54-4a84-b2cc-f20cfd12db87);"></path>
+</svg></svg></g></g></svg>

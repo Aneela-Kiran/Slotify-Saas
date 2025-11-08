@@ -1,0 +1,14 @@
+{
+  "name": "saas-product",
+  "version": "1.0.0",
+  "private":true,
+  "workspaces":["frontend","backend"],
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm:dev --workspace=frontend\" \"npm:dev --workspace=backend\"",
+     "start": "npm run start --workspace=backend"
+  },
+  "keywords": [],
+  "author": "Aneela Kiran",
+  "license": "ISC"
+}
